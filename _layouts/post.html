@@ -1,0 +1,4 @@
+---
+layout: default
+---
+<article class="post"><header><p class="prompt"><a href="{{ '/archive/' | relative_url }}">~/archive</a> / {{ page.date | date: "%Y-%m-%d" }}</p><h1>{{ page.title | escape }}</h1>{% if page.description %}<p class="muted">{{ page.description | escape }}</p>{% endif %}{% if page.author %}<p class="muted">{{ page.author | escape }}</p>{% endif %}</header><div class="prose">{{ content }}</div><p><a href="{{ '/archive/' | relative_url }}">← All entries</a></p></article>
