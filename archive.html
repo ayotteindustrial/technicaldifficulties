@@ -1,0 +1,7 @@
+---
+layout: default
+title: Archive
+permalink: /archive/
+---
+<p class="prompt">~/technicaldifficulties $ ls -lt</p><h1>Archive</h1>
+{% for post in site.posts %}<article class="entry"><time>{{ post.date | date: "%Y-%m-%d" }}</time><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2></article>{% else %}<p class="muted">No entries published yet.</p>{% endfor %}
