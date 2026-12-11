@@ -1,0 +1,15 @@
+title: Technical Difficulties
+description: Engineering, experiments, and things that don't quite work.
+url: https://ayotteindustrial.github.io
+baseurl: /technicaldifficulties
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+background_image: ""
+background_opacity: 0.10
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
