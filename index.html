@@ -1,0 +1,13 @@
+---
+layout: default
+title: Home
+---
+<p class="prompt">~/technicaldifficulties $ ls</p>
+<h1>Technical Difficulties<span class="accent">_</span></h1>
+<p class="muted">Notes on engineering, experiments, and things that don't quite work.</p>
+<h2>Latest entries</h2>
+{% for post in site.posts %}
+<article class="entry"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 | escape }}</p></article>
+{% else %}
+<p class="muted">No entries published yet.</p>
+{% endfor %}
