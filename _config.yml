@@ -5,8 +5,8 @@ baseurl: /technicaldifficulties
 markdown: kramdown
 highlighter: rouge
 permalink: /posts/:year/:month/:day/:title/
-background_image: ""
-background_opacity: 0.10
+background_image: "/assets/ascii-3.svg"
+background_opacity: 0.30
 defaults:
   - scope:
       path: ""
